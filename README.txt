@@ -1,7 +1,15 @@
-ATHLETE OS 2027 – oppdatert versjon
+ATHLETE OS 2027 v4.0
 
-Last opp alle filene i rotmappen til GitHub-repositoryet og erstatt eksisterende filer.
-Ikke slett repositoryet. De eksisterende localStorage-nøklene athlete_sessions, athlete_knees, athlete_routines og athlete_routine_day er beholdt.
-Ta en sikkerhetskopi fra appen før oppdatering. Data lagres lokalt i nettleseren og synkroniseres ikke automatisk mellom enheter.
+Oppdatering:
+1. Ta sikkerhetskopi fra den gamle appen.
+2. Pakk ut ZIP-filen.
+3. Last opp alle filene i athlete-update til roten av GitHub-repositoryet.
+4. Erstatt eksisterende filer med samme navn.
+5. Commit changes. GitHub Pages publiserer automatisk.
+6. Lukk appen helt og åpne på nytt. Ved gammel visning: slett nettstedsdata/cache for appen eller åpne i privat fane først.
 
-Funksjoner: kompakt startside med avsjekk øverst, grafer, 6-aksers ferdighetskart, morsomme statistikker, detaljert muskelkart, treningslogg og kneoversikt.
+Data:
+V4 beholder de tidligere localStorage-nøklene for sessions, knees, foods og routines. Nye styrkeprogram lagres separat. Eksporter backup før oppdatering.
+
+Styrke:
+To redigerbare økter med avkryssingsbokser. Når økten fullføres, registreres en styrkeøkt automatisk. Standardøvelsene er et forsiktig utgangspunkt og ikke en medisinsk behandlingsplan. Tilpass og hopp over alt som gir smerte.
