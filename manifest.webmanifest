@@ -1,10 +1,1 @@
-{
-  "name": "ATHLETE OS 2027",
-  "short_name": "ATHLETE OS",
-  "description": "Personlig treningssystem og aktivitetslogg",
-  "start_url": "./",
-  "display": "standalone",
-  "background_color": "#0d141b",
-  "theme_color": "#101820",
-  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
-}
+{"name":"ATHLETE OS 2027","short_name":"ATHLETE OS","start_url":"./","scope":"./","display":"standalone","background_color":"#0c131a","theme_color":"#101820","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}

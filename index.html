@@ -1,145 +1,30 @@
 <!doctype html>
 <html lang="no">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#101820">
-  <meta name="description" content="ATHLETE OS 2027 – treningsplan, logg og utvikling.">
-  <link rel="manifest" href="manifest.webmanifest">
-  <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
-  <title>ATHLETE OS 2027</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101820"><meta name="description" content="ATHLETE OS 2027 – treningssystem og utvikling.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css"><title>ATHLETE OS 2027</title>
 </head>
-<body>
-  <div class="app-shell">
-    <header class="topbar">
-      <div class="brand"><div class="brand-mark">A</div><div><div class="brand-name">ATHLETE OS</div><div class="brand-sub">2027 · PERFORMANCE SYSTEM</div></div></div>
-      <button class="icon-btn" id="exportBtn" title="Eksporter sikkerhetskopi" aria-label="Eksporter">⇧</button>
-    </header>
-    <main id="app">
-      <section class="page active" id="dashboard">
-        <div class="eyebrow" id="todayLabel">DASHBOARD</div>
-        <div class="hero">
-          <div><div class="hero-kicker">DAGENS FOKUS</div><h1 id="dayFocus">Bygg kontinuitet.</h1><p id="daySub">Små, gjennomførbare steg. Registrer det du faktisk gjør.</p></div>
-          <div class="hero-orbit"><span>27</span><small>OS</small></div>
-        </div>
-        <div class="section-head"><h2>Dagens oversikt</h2><span class="muted" id="dateText"></span></div>
-        <div class="grid two">
-          <article class="stat-card"><span class="stat-label">ØKTER DENNE UKEN</span><strong id="weekSessions">0</strong><span class="stat-foot">Registrerte økter</span></article>
-          <article class="stat-card"><span class="stat-label">TOTAL TID</span><strong id="weekMinutes">0 <small>min</small></strong><span class="stat-foot">Denne uken</span></article>
-        </div>
-        <article class="panel">
-          <div class="panel-head"><h3>Ukens aktivitet</h3><span class="pill">SISTE 7 DAGER</span></div>
-          <div class="bar-chart" id="weekChart"></div>
-        </article>
-        <div class="section-head"><h2>Rask registrering</h2><button class="text-btn" data-go="log">Se logg →</button></div>
-        <div class="quick-grid">
-          <button class="quick" data-quick="Volleyball"><span>🏐</span>Volleyball</button>
-          <button class="quick" data-quick="Styrke"><span>🏋️</span>Styrke</button>
-          <button class="quick" data-quick="Ski"><span>🎿</span>Ski</button>
-          <button class="quick" data-quick="Løping"><span>🏃</span>Løping</button>
-        </div>
-        <article class="panel coach"><div class="panel-head"><h3>Coach note</h3><span class="dot"></span></div><p>Kontinuitet slår enkeltøkter. Registrer belastning og hvordan kroppen reagerer dagen etter. Ikke øk treningsmengden når kneet gir kraftige smerter.</p></article>
-      </section>
-
-      <section class="page" id="log">
-        <div class="eyebrow">DATA & HISTORIKK</div><h1>Treningslogg</h1><p class="intro">Registrer øktene dine. Statistikken oppdateres automatisk.</p>
-        <form id="sessionForm" class="panel form-panel">
-          <h3>Ny økt</h3>
-          <div class="form-grid">
-            <label>Aktivitet<select id="activity"><option>Volleyball</option><option>Fotball</option><option>Styrke</option><option>Løping</option><option>Ski</option><option>Restitusjon</option><option>Annet</option></select></label>
-            <label>Dato<input id="sessionDate" type="date" required></label>
-            <label>Varighet (min)<input id="duration" type="number" min="1" max="600" placeholder="60" required></label>
-            <label>Opplevd belastning (1–10)<input id="rpe" type="number" min="1" max="10" placeholder="5"></label>
-            <label class="full">Notater<textarea id="notes" rows="2" placeholder="Hvordan føltes økten?"></textarea></label>
-          </div>
-          <button class="primary-btn" type="submit">+ Lagre økt</button>
-        </form>
-        <div class="section-head"><h2>Historikk</h2><span class="muted" id="sessionCount">0 økter</span></div>
-        <div id="sessionList" class="stack-list"></div>
-      </section>
-
-      <section class="page" id="plan">
-        <div class="eyebrow">STRUKTUR & PLANLEGGING</div><h1>Plan</h1><p class="intro">En fleksibel ukeoversikt. Tilpass etter skole, søvn og hvordan kneet reagerer.</p>
-        <div class="panel">
-          <div class="panel-head"><h3>Fast aktivitet</h3><span class="pill">NÅVÆRENDE</span></div>
-          <div class="plan-row"><span class="day">MAN</span><div><b>Volleyball</b><small>Følg med på kneets respons</small></div></div>
-          <div class="plan-row"><span class="day">TIR</span><div><b>Restitusjon / overkropp</b><small>Kun dersom symptomene tillater det</small></div></div>
-          <div class="plan-row"><span class="day">ONS</span><div><b>Volleyball</b><small>Registrer smerte etter økten</small></div></div>
-          <div class="plan-row"><span class="day">TOR</span><div><b>Rolig dag</b><small>Ikke legg inn løping før kneet er vurdert</small></div></div>
-          <div class="plan-row"><span class="day">FRE</span><div><b>Styrke – tilpasset</b><small>Overkropp og smertefrie øvelser</small></div></div>
-          <div class="plan-row"><span class="day">LØR</span><div><b>Ski / fri</b><small>Kun hvis kneet tåler aktiviteten</small></div></div>
-          <div class="plan-row"><span class="day">SØN</span><div><b>Restitusjon</b><small>Oppsummer uken</small></div></div>
-        </div>
-        <article class="notice"><b>Belastningsstyring</b><p>Du har rapportert betydelige knesmerter etter volleyball. Ikke bruk denne planen som klarsignal til ekstra løping, hopping eller ski. Få kneet vurdert av fysioterapeut eller lege sammen med en foresatt.</p></article>
-      </section>
-
-      <section class="page" id="strength">
-        <div class="eyebrow">STYRKE & BEVEGELSE</div><h1>Styrke</h1><p class="intro">Hjemmeprogram med manualer og curlstang. Ingen benk nødvendig.</p>
-        <article class="panel">
-          <div class="panel-head"><h3>Økt A · overkropp og kjerne</h3><span class="pill">KONTROLLERT</span></div>
-          <div class="exercise"><div><b>Gulvpress med manualer</b><small>3 × 8–12 · rolig tempo</small></div><label class="tick"><input type="checkbox"> Utført</label></div>
-          <div class="exercise"><div><b>Enarms roing med manual</b><small>3 × 8–12 per side</small></div><label class="tick"><input type="checkbox"> Utført</label></div>
-          <div class="exercise"><div><b>Skulderpress sittende</b><small>2 × 8–10 · lett og kontrollert</small></div><label class="tick"><input type="checkbox"> Utført</label></div>
-          <div class="exercise"><div><b>Bicepscurl med curlstang</b><small>2 × 10–12</small></div><label class="tick"><input type="checkbox"> Utført</label></div>
-          <div class="exercise"><div><b>Dead bug</b><small>2 × 8 per side</small></div><label class="tick"><input type="checkbox"> Utført</label></div>
-        </article>
-        <article class="panel">
-          <div class="panel-head"><h3>Økt B · overkropp og kjerne</h3><span class="pill">KONTROLLERT</span></div>
-          <div class="exercise"><div><b>Push-ups mot stabil forhøyning</b><small>2–3 × 6–12 · smertefri variant</small></div><label class="tick"><input type="checkbox"> Utført</label></div>
-          <div class="exercise"><div><b>Roing med curlstang</b><small>3 × 8–12 · nøytral rygg</small></div><label class="tick"><input type="checkbox"> Utført</label></div>
-          <div class="exercise"><div><b>Sidehev med manualer</b><small>2 × 10–12</small></div><label class="tick"><input type="checkbox"> Utført</label></div>
-          <div class="exercise"><div><b>Hammercurl</b><small>2 × 10–12</small></div><label class="tick"><input type="checkbox"> Utført</label></div>
-          <div class="exercise"><div><b>Bird dog</b><small>2 × 8 per side</small></div><label class="tick"><input type="checkbox"> Utført</label></div>
-        </article>
-        <article class="notice"><b>Viktig om kneet</b><p>Dette er ikke et rehabiliteringsprogram. Stopp eller bytt øvelse hvis den gir smerte. Ikke tren til utmattelse eller test maksløft. Få individuell veiledning om beinøvelser fra fysioterapeut.</p></article>
-      </section>
-
-      <section class="page" id="knee">
-        <div class="eyebrow">HELSE & BELASTNING</div><h1>Kneoversikt</h1><p class="intro">Følg utviklingen og se hvordan aktivitet påvirker symptomene.</p>
-        <form id="kneeForm" class="panel form-panel">
-          <h3>Registrer kneet</h3>
-          <div class="form-grid">
-            <label>Dato<input id="kneeDate" type="date" required></label>
-            <label>Smerte (0–10)<input id="pain" type="number" min="0" max="10" placeholder="2" required></label>
-            <label>Situasjon<select id="kneeWhen"><option>Vanlig dag</option><option>Under aktivitet</option><option>Rett etter aktivitet</option><option>Morgenen etter</option><option>Senere på dagen</option></select></label>
-            <label>Aktivitet<select id="kneeActivity"><option>Ingen / hvile</option><option>Volleyball</option><option>Fotball</option><option>Løping</option><option>Ski</option><option>Styrke</option><option>Annet</option></select></label>
-            <label class="full">Notater<textarea id="kneeNotes" rows="2" placeholder="Stivhet, hevelse, hva som hjalp ..."></textarea></label>
-          </div>
-          <button class="primary-btn" type="submit">Lagre registrering</button>
-        </form>
-        <div class="section-head"><h2>Siste registreringer</h2></div><div id="kneeList" class="stack-list"></div>
-        <article class="notice"><b>Ta dette videre</b><p>Du har fortalt at smerten kan bli 7–8/10 etter volleyball og være til stede morgenen etter. Fortell en foresatt og få vurdering hos fysioterapeut eller lege før du øker treningsbelastningen. Søk raskere hjelp ved tydelig hevelse, låsning, ustabilitet eller problemer med å belaste beinet.</p></article>
-      </section>
-
-      <section class="page" id="routine">
-        <div class="eyebrow">VANER & KONSISTENS</div><h1>Rutiner</h1><p class="intro">En enkel struktur som gjør det lettere å møte opp hver dag.</p>
-        <article class="panel"><div class="panel-head"><h3>Morgenrutine</h3><span class="pill" id="morningProgress">0/4</span></div><div id="morningChecks"></div></article>
-        <article class="panel"><div class="panel-head"><h3>Dagsrutine</h3><span class="pill" id="dailyProgress">0/5</span></div><div id="dailyChecks"></div></article>
-        <div class="add-routine"><input id="newRoutine" placeholder="Legg til egen vane"><select id="routineType"><option value="daily">Dag</option><option value="morning">Morgen</option></select><button id="addRoutine" class="primary-btn">Legg til</button></div>
-      </section>
-
-      <section class="page" id="stats">
-        <div class="eyebrow">UTVIKLING & ANALYSE</div><h1>Statistikk</h1><p class="intro">Bare data du selv har registrert. Ingen oppdiktede resultater.</p>
-        <div class="grid two">
-          <article class="stat-card"><span class="stat-label">REGISTRERTE ØKTER</span><strong id="allSessions">0</strong><span class="stat-foot">Totalt</span></article>
-          <article class="stat-card"><span class="stat-label">TRENINGSTID</span><strong id="allMinutes">0 <small>min</small></strong><span class="stat-foot">Totalt</span></article>
-        </div>
-        <article class="panel"><div class="panel-head"><h3>Aktivitetsfordeling</h3></div><div id="activityBreakdown" class="breakdown"></div></article>
-        <article class="panel"><div class="panel-head"><h3>Muskelkart</h3><span class="pill">OVERSIKT</span></div><p class="muted small">Foreløpig oversikt over muskelgrupper i styrkeøktene. Dette er ikke en måling av faktisk muskelaktivering.</p><div class="muscle-grid"><div class="muscle"><div class="body-shape front"><span class="shoulder"></span><span class="chest"></span><span class="arms"></span><span class="core"></span></div><b>Forside</b><small>Bryst · skuldre · armer · mage</small></div><div class="muscle"><div class="body-shape back"><span class="shoulder"></span><span class="back"></span><span class="arms"></span><span class="core"></span></div><b>Bakside</b><small>Øvre rygg · armer · kjerne</small></div></div></article>
-      </section>
-    </main>
-    <nav class="bottom-nav">
-      <button class="nav-item active" data-page="dashboard"><span>⌂</span><small>Hjem</small></button>
-      <button class="nav-item" data-page="log"><span>＋</span><small>Logg</small></button>
-      <button class="nav-item" data-page="plan"><span>▦</span><small>Plan</small></button>
-      <button class="nav-item" data-page="strength"><span>◈</span><small>Styrke</small></button>
-      <button class="nav-item" data-page="knee"><span>⌁</span><small>Kne</small></button>
-      <button class="nav-item" data-page="routine"><span>✓</span><small>Rutiner</small></button>
-      <button class="nav-item" data-page="stats"><span>↗</span><small>Data</small></button>
-    </nav>
-  </div>
-  <div id="toast" class="toast"></div>
-  <script src="app.js"></script>
-</body>
-</html>
+<body><div class="shell">
+<header class="topbar"><div class="brand"><div class="mark">A</div><div><b>ATHLETE OS</b><small>2027 · PERFORMANCE</small></div></div><button id="exportBtn" class="icon-btn" aria-label="Eksporter sikkerhetskopi">⇧</button></header>
+<main>
+<section class="page active" id="home">
+ <div class="eyebrow" id="todayLabel">DAGENS OVERSIKT</div><div class="welcome"><div><h1>Hold kursen.</h1><p>Små steg. Reell fremgang.</p></div><div class="year">27<span>OS</span></div></div>
+ <article class="panel routines-home"><div class="panel-title"><div><span class="eyebrow">START HER</span><h2>Dagens avsjekk</h2></div><span class="pill" id="homeRoutineProgress">0/0</span></div><div id="homeChecks"></div><button class="quiet-btn" data-go="routines">Rediger rutiner →</button></article>
+ <div class="stats-grid"><article class="stat"><small>ØKTER DENNE UKEN</small><strong id="weekSessions">0</strong></article><article class="stat"><small>TRENINGSTID</small><strong id="weekMinutes">0 <em>min</em></strong></article><article class="stat"><small>LØPT DENNE UKEN</small><strong id="weekDistance">0 <em>km</em></strong></article><article class="stat"><small>TOTALT AKTIV</small><strong id="allHours">0 <em>t</em></strong></article></div>
+ <article class="panel"><div class="panel-title"><h2>Ukentlig aktivitet</h2><span class="pill">MINUTTER</span></div><div id="weekChart" class="chart bars"></div></article>
+ <article class="panel"><div class="panel-title"><h2>Athlete skill map</h2><span class="pill">10 KM · 40:00</span></div><p class="muted">Utviklingsindikatorer basert på registrerte data – ikke en medisinsk eller vitenskapelig test.</p><div id="skillMap" class="radar-wrap"></div><div id="skillLegend" class="skill-legend"></div></article>
+ <div class="two-col"><article class="panel"><div class="panel-title"><h2>Elefanter løftet 🐘</h2></div><strong class="fun-number" id="elephants">0,00</strong><p class="muted tiny">Styrkevolum delt på 6 000 kg. Bare registrerte sett teller.</p></article><article class="panel"><div class="panel-title"><h2>Rundt jorda 🌍</h2></div><strong class="fun-number" id="earthLaps">0,00 %</strong><p class="muted tiny">Andel av jordas omkrets løpt.</p></article></div>
+ <div class="panel quick-panel"><div class="panel-title"><h2>Hurtigregistrering</h2></div><div class="quick-grid"><button data-quick="Løping">🏃 Løping</button><button data-quick="Styrke">🏋️ Styrke</button><button data-quick="Volleyball">🏐 Volleyball</button><button data-quick="Ski">🎿 Ski</button></div></div>
+</section>
+<section class="page" id="training"><div class="eyebrow">TRENING</div><h1>Logg økt</h1><p class="intro">Registrer det du faktisk gjør. Statistikken oppdateres automatisk.</p>
+<form id="sessionForm" class="panel form"><div class="form-grid"><label>Aktivitet<select id="activity"><option>Volleyball</option><option>Fotball</option><option>Styrke</option><option>Løping</option><option>Ski</option><option>Restitusjon</option><option>Annet</option></select></label><label>Dato<input id="sessionDate" type="date" required></label><label>Varighet (min)<input id="duration" type="number" min="1" max="600" required></label><label>Belastning (RPE 1–10)<input id="rpe" type="number" min="1" max="10"></label><label>Distance (km)<input id="distance" type="number" min="0" step="0.1" placeholder="Valgfritt"></label><label>5 km-tid (minutter)<input id="paceTest" type="number" min="1" step="0.1" placeholder="Kun ved test"></label><label class="full">Øvelse (styrke)<input id="exercise" placeholder="F.eks. roing med manualer"></label><label>Sett<input id="sets" type="number" min="0" max="30" placeholder="0"></label><label>Repetisjoner per sett<input id="reps" type="number" min="0" max="100" placeholder="0"></label><label>Belastning per repetisjon (kg)<input id="load" type="number" min="0" step="0.5" placeholder="0"></label><label class="full">Notater<textarea id="notes" rows="2" placeholder="Hvordan føltes økten?"></textarea></label></div><button class="primary" type="submit">Lagre økt</button></form>
+ <div class="panel"><div class="panel-title"><h2>Historikk</h2><span class="pill" id="sessionCount">0 økter</span></div><div id="sessionList" class="list"></div></div></section>
+<section class="page" id="insights"><div class="eyebrow">UTVIKLING</div><h1>Statistikk</h1><p class="intro">Grafer og nøkkeltall fra dine registreringer.</p><div class="stats-grid"><article class="stat"><small>ØKTER TOTALT</small><strong id="allSessions">0</strong></article><article class="stat"><small>TIMER TOTALT</small><strong id="totalHours">0</strong></article><article class="stat"><small>DISTANSE TOTALT</small><strong id="totalDistance">0 <em>km</em></strong></article><article class="stat"><small>STYRKEVOLUM</small><strong id="totalVolume">0 <em>kg</em></strong></article></div><article class="panel"><div class="panel-title"><h2>Aktivitetstyper</h2></div><div id="activityChart"></div></article><article class="panel"><div class="panel-title"><h2>Løpsutvikling</h2><span class="pill">KM</span></div><div id="runChart" class="chart bars"></div><p class="muted tiny">Viser distanse per registrert løpeøkt. Ikke en prognose for 10 km.</p></article><article class="panel"><div class="panel-title"><h2>Personlige milepæler</h2></div><div id="milestones" class="milestones"></div></article></section>
+<section class="page" id="muscles"><div class="eyebrow">STYRKEANALYSE</div><h1>Muskelkart</h1><p class="intro">Estimert treningseksponering ut fra øvelsene du logger. Ikke et mål på faktisk muskelaktivering.</p><div class="segmented"><button class="selected" data-range="7">7 dager</button><button data-range="30">30 dager</button><button data-range="90">90 dager</button></div><div class="anatomy-grid"><article class="panel"><h2>Forside</h2><svg viewBox="0 0 180 360" class="anatomy" role="img" aria-label="Muskelkart forside"><circle cx="90" cy="23" r="17"/><path d="M68 48 Q90 38 112 48 L125 115 112 175 108 235 102 340 78 340 72 235 68 175 55 115Z"/><path d="M57 58 L28 78 12 178 28 184 52 112 M123 58 L152 78 168 178 152 184 128 112"/><path class="muscle-zone" data-muscle="shoulders" d="M58 57 Q43 54 42 82 L58 98 72 76Z M122 57 Q137 54 138 82 L122 98 108 76Z"/><path class="muscle-zone" data-muscle="chest" d="M67 65 Q90 53 113 65 L109 105 91 112 71 105Z"/><path class="muscle-zone" data-muscle="arms" d="M29 86 L47 91 36 159 21 157Z M151 86 L133 91 144 159 159 157Z"/><path class="muscle-zone" data-muscle="core" d="M72 112 L108 112 105 171 75 171Z"/><path class="muscle-zone" data-muscle="quads" d="M72 180 L89 180 86 267 68 267Z M91 180 L108 180 112 267 94 267Z"/><path class="muscle-zone" data-muscle="calves" d="M69 275 L85 275 82 337 69 337Z M95 275 L111 275 111 337 98 337Z"/></svg><div class="tiny muted">Trykk på muskelgruppene i listen under.</div></article><article class="panel"><h2>Bakside</h2><svg viewBox="0 0 180 360" class="anatomy" role="img" aria-label="Muskelkart bakside"><circle cx="90" cy="23" r="17"/><path d="M68 48 Q90 38 112 48 L125 115 112 175 108 235 102 340 78 340 72 235 68 175 55 115Z"/><path d="M57 58 L28 78 12 178 28 184 52 112 M123 58 L152 78 168 178 152 184 128 112"/><path class="muscle-zone" data-muscle="shoulders" d="M58 57 Q43 54 42 82 L58 98 72 76Z M122 57 Q137 54 138 82 L122 98 108 76Z"/><path class="muscle-zone" data-muscle="back" d="M70 72 L110 72 116 137 90 157 64 137Z"/><path class="muscle-zone" data-muscle="arms" d="M29 86 L47 91 36 159 21 157Z M151 86 L133 91 144 159 159 157Z"/><path class="muscle-zone" data-muscle="glutes" d="M70 163 Q90 151 110 163 L108 202 90 211 72 202Z"/><path class="muscle-zone" data-muscle="hamstrings" d="M72 207 L88 207 85 270 68 270Z M92 207 L108 207 112 270 95 270Z"/><path class="muscle-zone" data-muscle="calves" d="M69 275 L85 275 82 337 69 337Z M95 275 L111 275 111 337 98 337Z"/></svg><div class="tiny muted">Fargene viser estimert eksponering.</div></article></div><div class="panel"><div class="panel-title"><h2>Muskelgrupper</h2><span class="pill" id="muscleRangeLabel">SISTE 7 DAGER</span></div><div id="muscleList" class="muscle-list"></div></div></section>
+<section class="page" id="knee"><div class="eyebrow">BELASTNING & RESPONS</div><h1>Kneoversikt</h1><p class="intro">Følg med på hvordan kneet reagerer under og etter aktivitet.</p><form id="kneeForm" class="panel form"><div class="form-grid"><label>Dato<input id="kneeDate" type="date" required></label><label>Smerte (0–10)<input id="pain" type="number" min="0" max="10" required></label><label>Situasjon<select id="kneeWhen"><option>Vanlig dag</option><option>Under aktivitet</option><option>Rett etter aktivitet</option><option>Morgenen etter</option><option>Senere på dagen</option></select></label><label>Aktivitet<select id="kneeActivity"><option>Hvile</option><option>Volleyball</option><option>Fotball</option><option>Løping</option><option>Ski</option><option>Styrke</option><option>Annet</option></select></label><label class="full">Notater<textarea id="kneeNotes" rows="2" placeholder="Stivhet, hevelse, funksjon ..."></textarea></label></div><button class="primary" type="submit">Lagre kne-status</button></form><div class="panel"><div class="panel-title"><h2>Registreringer</h2></div><div id="kneeList" class="list"></div></div><div class="notice">Gjentatte smerter på 7–8/10 etter volleyball og smerter dagen etter bør vurderes av fysioterapeut eller lege sammen med en foresatt. Ikke bruk appen som medisinsk vurdering.</div></section>
+<section class="page" id="routines"><div class="eyebrow">DAGLIG KONSISTENS</div><h1>Rutiner</h1><p class="intro">Kryss av det du faktisk har gjennomført.</p><div class="panel"><div class="panel-title"><h2>Morgen</h2><span class="pill" id="morningProgress">0/0</span></div><div id="morningChecks"></div></div><div class="panel"><div class="panel-title"><h2>Dag</h2><span class="pill" id="dailyProgress">0/0</span></div><div id="dailyChecks"></div></div><form id="routineForm" class="add-routine"><input id="newRoutine" placeholder="Ny rutine" required><select id="routineType"><option value="daily">Dag</option><option value="morning">Morgen</option></select><button class="primary">Legg til</button></form></section>
+<section class="page" id="plan"><div class="eyebrow">STRUKTUR</div><h1>Plan</h1><p class="intro">Fleksibel ukeoversikt. Tilpass etter kneets respons og faglig vurdering.</p><div class="panel plan-list"><div><b>MANDAG</b><span>Volleyball</span></div><div><b>TIRSDAG</b><span>Restitusjon / smertefri overkropp</span></div><div><b>ONSDAG</b><span>Volleyball</span></div><div><b>TORSDAG</b><span>Rolig dag</span></div><div><b>FREDAG</b><span>Tilpasset styrke</span></div><div><b>LØRDAG</b><span>Ski eller hvile hvis kneet tåler det</span></div><div><b>SØNDAG</b><span>Restitusjon og ukesoppsummering</span></div></div><div class="notice">Ikke legg til løping, hopping eller hardere skiøkter før de tilbakevendende sterke knesmertene er vurdert.</div></section>
+</main>
+<nav class="bottom-nav"><button class="nav-item active" data-page="home"><span>⌂</span><small>Hjem</small></button><button class="nav-item" data-page="training"><span>＋</span><small>Logg</small></button><button class="nav-item" data-page="insights"><span>↗</span><small>Data</small></button><button class="nav-item" data-page="muscles"><span>◉</span><small>Muskler</small></button><button class="nav-item" data-page="knee"><span>⌁</span><small>Kne</small></button><button class="nav-item" data-page="plan"><span>▦</span><small>Plan</small></button></nav>
+</div><div id="toast" class="toast"></div><script src="app.js"></script></body></html>
