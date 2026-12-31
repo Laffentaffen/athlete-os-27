@@ -33,6 +33,7 @@
 </section>
 <section class="page" id="progress"><div class="page-head"><div><p class="eyebrow">DATA & UTVIKLING</p><h1>Performance</h1><p class="subhead">Følg trenden. Ikke jag enkeltmålinger.</p></div></div>
 <div class="metric-grid"><article class="metric-card"><span>ØKTER TOTALT</span><strong id="allSessions">0</strong></article><article class="metric-card"><span>TIMER TOTALT</span><strong id="totalHours">0</strong></article><article class="metric-card"><span>DISTANSE</span><strong id="totalDistance">0 <i>km</i></strong></article><article class="metric-card"><span>STYRKEVOLUM</span><strong id="totalVolume">0 <i>kg</i></strong></article></div>
+<article class="card chart-card performance-index-card"><div class="card-head"><div><p class="eyebrow">SAMLET UTVIKLING</p><h2>Physical Performance Index</h2></div><span class="unit-label">0–100</span></div><div class="index-summary"><strong id="performanceCurrent">—</strong><span id="performanceTrend">Venter på registreringer</span></div><div id="performanceChart" class="line-chart"></div><div id="performanceBreakdown" class="index-breakdown"></div><p class="footnote">En trendindikator, ikke en medisinsk test. Kondisjon vurderes fra registrerte 5 km-tester, styrke fra gjennomførte styrkeøkter og aktivitetsgrunnlag fra treningsminutter. Manglende datatyper utelates, ikke settes til null. Bruk samme testoppsett over tid for sammenlignbare resultater.</p></article>
 <article class="card chart-card"><div class="card-head"><h2>Aktivitetstyper</h2><span class="unit-label">ANTALL</span></div><div id="activityChart" class="horizontal-chart"></div></article>
 <article class="card chart-card"><div class="card-head"><h2>Treningstid</h2><span class="unit-label">MIN / UKE</span></div><div id="monthChart" class="bar-chart"></div></article>
 <article class="card chart-card"><div class="card-head"><h2>Løpsdistanse per økt</h2><span class="unit-label">KM</span></div><div id="runChart" class="bar-chart"></div><p class="footnote">Viser registrerte økter – ikke beregnet kapasitet.</p></article>
@@ -42,40 +43,8 @@
 </section>
 <section class="page" id="body"><div class="page-head"><div><p class="eyebrow">STYRKEANALYSE</p><h1>Muscle map</h1><p class="subhead">Se hvilke muskelgrupper øvelsene dine belaster.</p></div></div>
 <div class="segmented"><button class="selected" data-range="7">7 dager</button><button data-range="30">30 dager</button><button data-range="90">90 dager</button></div>
-<div class="anatomy-layout"><article class="card anatomy-card"><div class="card-head"><h2>Forside</h2><span class="unit-label">ANTERIOR</span></div>
-<svg class="body-svg" viewBox="0 0 320 610" role="img" aria-label="Detaljert muskelkart, menneskekropp sett forfra">
-<g class="silhouette">
-<ellipse cx="160" cy="48" rx="29" ry="37"/><path d="M145 82 L145 103 Q128 105 111 117 L91 130 75 160 83 224 96 239 108 220 102 166 124 151 119 222 110 265 112 312 119 352 111 420 103 493 105 580 Q122 590 137 580 L151 493 160 443 169 493 183 580 Q198 590 215 580 L217 493 209 420 201 352 208 312 210 265 201 222 196 151 218 166 212 220 224 239 237 224 245 160 229 130 209 117 Q192 105 175 103 L175 82Z"/>
-<path d="M91 130 Q73 136 66 164 L49 241 37 302 48 311 62 253 82 190 104 151Z M229 130 Q247 136 254 164 L271 241 283 302 272 311 258 253 238 190 216 151Z"/>
-<path d="M112 312 Q135 321 160 319 Q185 321 208 312 L202 352 194 365 126 365 118 352Z"/>
-</g>
-<g class="muscle-zone" data-muscle="delts"><path d="M111 119 Q91 117 83 145 L103 177 122 151Z M209 119 Q229 117 237 145 L217 177 198 151Z"/></g>
-<g class="muscle-zone" data-muscle="chest"><path d="M124 145 Q141 132 158 145 L157 190 Q139 201 119 184Z M162 145 Q179 132 196 145 L201 184 Q181 201 163 190Z"/></g>
-<g class="muscle-zone" data-muscle="biceps"><path d="M84 174 Q96 166 105 178 L96 232 80 226Z M236 174 Q224 166 215 178 L224 232 240 226Z"/></g>
-<g class="muscle-zone" data-muscle="forearms"><path d="M77 236 L94 240 78 294 59 289Z M243 236 L226 240 242 294 261 289Z"/></g>
-<g class="muscle-zone" data-muscle="abs"><path d="M132 199 Q160 207 188 199 L190 277 Q160 289 130 277Z"/><path class="anatomy-detail" d="M160 202 V280 M132 221 Q160 228 188 221 M131 244 Q160 251 189 244 M130 265 Q160 272 190 265"/></g>
-<g class="muscle-zone" data-muscle="obliques"><path d="M116 197 L131 202 129 276 113 266 108 222Z M204 197 L189 202 191 276 207 266 212 222Z"/></g>
-<g class="muscle-zone" data-muscle="quads"><path d="M119 326 Q137 318 154 329 L149 410 119 421 113 378Z M166 329 Q183 318 201 326 L207 378 201 421 171 410Z"/></g>
-<g class="muscle-zone" data-muscle="calves"><path d="M119 432 Q135 427 148 438 L142 503 132 552 113 550 112 495Z M172 438 Q185 427 201 432 L208 495 207 550 188 552 178 503Z"/></g>
-<g class="anatomy-lines"><path d="M145 104 Q160 112 175 104 M121 222 Q160 232 199 222 M112 312 Q160 326 208 312 M160 290 V318 M160 443 V478 M151 493 L137 580 M169 493 L183 580 M83 224 L96 239 M237 224 L224 239"/></g>
-</svg></article><article class="card anatomy-card"><div class="card-head"><h2>Bakside</h2><span class="unit-label">POSTERIOR</span></div>
-<svg class="body-svg" viewBox="0 0 320 610" role="img" aria-label="Detaljert muskelkart, menneskekropp sett bakfra">
-<g class="silhouette">
-<ellipse cx="160" cy="48" rx="29" ry="37"/><path d="M145 82 L145 103 Q128 105 111 117 L91 130 75 160 83 224 96 239 108 220 102 166 124 151 119 222 110 265 112 312 119 352 111 420 103 493 105 580 Q122 590 137 580 L151 493 160 443 169 493 183 580 Q198 590 215 580 L217 493 209 420 201 352 208 312 210 265 201 222 196 151 218 166 212 220 224 239 237 224 245 160 229 130 209 117 Q192 105 175 103 L175 82Z"/>
-<path d="M91 130 Q73 136 66 164 L49 241 37 302 48 311 62 253 82 190 104 151Z M229 130 Q247 136 254 164 L271 241 283 302 272 311 258 253 238 190 216 151Z"/>
-<path d="M112 312 Q135 321 160 319 Q185 321 208 312 L202 352 194 365 126 365 118 352Z"/>
-</g>
-<g class="muscle-zone" data-muscle="traps"><path d="M137 111 L160 121 183 111 204 151 180 202 160 218 140 202 116 151Z"/></g>
-<g class="muscle-zone" data-muscle="rearDelts"><path d="M111 119 Q91 117 83 145 L103 177 122 151Z M209 119 Q229 117 237 145 L217 177 198 151Z"/></g>
-<g class="muscle-zone" data-muscle="triceps"><path d="M84 174 Q96 166 105 178 L96 232 80 226Z M236 174 Q224 166 215 178 L224 232 240 226Z"/></g>
-<g class="muscle-zone" data-muscle="forearms"><path d="M77 236 L94 240 78 294 59 289Z M243 236 L226 240 242 294 261 289Z"/></g>
-<g class="muscle-zone" data-muscle="lats"><path d="M119 166 L143 184 151 264 128 282 112 235Z M201 166 L177 184 169 264 192 282 208 235Z"/></g>
-<g class="muscle-zone" data-muscle="lowerback"><path d="M145 211 L175 211 184 286 160 302 136 286Z"/><path class="anatomy-detail" d="M160 216 V294 M145 230 L137 278 M175 230 L183 278"/></g>
-<g class="muscle-zone" data-muscle="glutes"><path d="M119 315 Q139 306 158 321 L157 373 Q138 390 119 365Z M162 321 Q181 306 201 315 L201 365 Q182 390 163 373Z"/></g>
-<g class="muscle-zone" data-muscle="hamstrings"><path d="M119 379 Q135 371 153 382 L148 449 119 460 113 419Z M167 382 Q185 371 201 379 L207 419 201 460 172 449Z"/></g>
-<g class="muscle-zone" data-muscle="calves"><path d="M119 466 Q135 457 149 471 L143 516 132 552 113 550 112 500Z M171 471 Q185 457 201 466 L208 500 207 550 188 552 177 516Z"/></g>
-<g class="anatomy-lines"><path d="M145 104 Q160 112 175 104 M160 121 V211 M119 222 Q160 235 201 222 M112 312 Q160 326 208 312 M160 302 V316 M160 374 V443 M151 493 L137 580 M169 493 L183 580"/></g>
-</svg></article></div>
+<div class="anatomy-layout"><article class="card anatomy-card"><div class="card-head"><h2>Forside</h2><span class="unit-label">ANTERIOR</span></div><div class="body-svg" id="anatomyFront" aria-label="Anatomisk muskelkart, forside"></div></article>
+<article class="card anatomy-card"><div class="card-head"><h2>Bakside</h2><span class="unit-label">POSTERIOR</span></div><div class="body-svg" id="anatomyBack" aria-label="Anatomisk muskelkart, bakside"></div></article></div>
 <article class="card"><div class="card-head"><div><h2>Muskelgrupper</h2><p class="footnote">Trykk på en gruppe i listen for detaljer.</p></div><span class="count" id="muscleRangeLabel">7 DAGER</span></div><div id="muscleList" class="muscle-list"></div></article>
 </section>
 <section class="page" id="knee"><div class="page-head"><div><p class="eyebrow">HELSE & BELASTNING</p><h1>Kneoversikt</h1><p class="subhead">Registrer symptomer og hvordan de endrer seg.</p></div></div>

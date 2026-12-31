@@ -1,15 +1,24 @@
-ATHLETE OS 2027 v4.0
+ATHLETE OS 2027 v5.0
 
-Oppdatering:
-1. Ta sikkerhetskopi fra den gamle appen.
+NYTT I V5
+1. Oppgradert muskelkart med mer anatomisk kroppsform, muskelavgrensninger og for-/bakside.
+2. Physical Performance Index med historisk ukesgraf og delindikatorer for kondisjon, styrke og aktivitetsgrunnlag.
+3. Grafen bruker registrerte data. Manglende datatyper utelates; det fylles ikke inn oppdiktede resultater.
+
+OPPDATERING
+1. Eksporter sikkerhetskopi fra Athlete OS før du oppdaterer.
 2. Pakk ut ZIP-filen.
-3. Last opp alle filene i athlete-update til roten av GitHub-repositoryet.
-4. Erstatt eksisterende filer med samme navn.
-5. Commit changes. GitHub Pages publiserer automatisk.
-6. Lukk appen helt og åpne på nytt. Ved gammel visning: slett nettstedsdata/cache for appen eller åpne i privat fane først.
+3. Last opp alle filene i mappen athlete-update til roten av GitHub-repositoryet og erstatt filene med samme navn.
+4. Commit changes. GitHub Pages publiserer automatisk.
+5. Lukk appen helt og åpne på nytt. Service worker-cache er oppdatert til v5. Hvis gammel visning fortsatt vises, last siden på nytt eller tøm nettstedsdata.
 
-Data:
-V4 beholder de tidligere localStorage-nøklene for sessions, knees, foods og routines. Nye styrkeprogram lagres separat. Eksporter backup før oppdatering.
+DATA OG TOLKNING
+- Eksisterende localStorage-nøkler er beholdt. Tidligere økter, rutiner, kne- og matlogg skal derfor følge med på samme nettleser/enhet.
+- Kondisjon i Physical Performance Index vurderes fra registrerte løpeøkter med distanse ca. 5 km (4,8–5,2 km) og utfylt felt for 5 km-test i minutter. Første registrerte test er personlig referanse; senere tester sammenlignes med denne.
+- Styrkeindikatoren viser gjennomførte styrkeøkter per uke (0–2 økter gir 0–100). Den måler treningskontinuitet, ikke maksimal styrke eller løftet kilo.
+- Aktivitetsgrunnlaget bruker minutter med registrert aktivitet per uke (300 min tilsvarer 100 på denne delskalaen). Det er en enkel treningsloggindikator, ikke en helsevurdering.
+- Totalindeksen vekter kondisjon 40 %, styrke 35 % og aktivitetsgrunnlag 25 %. Når en datatype mangler, justeres vektene mellom de tilgjengelige datatypene.
+- En 5 km-test må registreres med aktivitet «Løping», distanse 5,0 km og testtid i minutter for å inngå i kondisjonsdelen.
 
-Styrke:
-To redigerbare økter med avkryssingsbokser. Når økten fullføres, registreres en styrkeøkt automatisk. Standardøvelsene er et forsiktig utgangspunkt og ikke en medisinsk behandlingsplan. Tilpass og hopp over alt som gir smerte.
+VIKTIG
+Dette er en trendindikator for egen treningslogg, ikke en vitenskapelig test eller medisinsk vurdering. Sammenlign helst like testforhold. Muscle map er en illustrativ muskeloversikt, ikke en presis medisinsk anatomiplansje.
