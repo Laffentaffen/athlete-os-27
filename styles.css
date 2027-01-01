@@ -27,3 +27,15 @@
 
 /* v6 anatomical atlas: human proportions, softer contours and clearer muscle separation */
 .body-svg{max-width:330px;padding:4px 0}.body-svg svg{filter:drop-shadow(0 5px 14px #0005)}.silhouette circle,.silhouette path{fill:#657568;fill-opacity:.72;stroke:#a6b6a5;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.muscle-zone path{fill:#91a982;fill-opacity:.62;stroke:#d0dfc4;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}.muscle-zone.active path{fill:#c4e99b;fill-opacity:.98;stroke:#f0ffdf;stroke-width:2}.anatomy-detail path{fill:none;stroke:#344538;stroke-width:1.7;stroke-linecap:round;opacity:.78}.anatomy-joints path{fill:none;stroke:#aab9a8;stroke-width:1.2;stroke-dasharray:3 5;opacity:.55}
+
+/* v7: anatomical atlas inspired by classic anterior/posterior muscle charts */
+.anatomy-card{background:linear-gradient(180deg,#f6f0e8 0%,#eee7dc 100%);color:#222923;border:1px solid #d4cabc}
+.anatomy-card .unit-label{color:#68766d}
+.anatomy-card .card-head h2{color:#1f2922}
+.body-svg{max-width:330px;padding:8px 0 2px}
+.body-svg svg{width:100%;height:auto;display:block;overflow:visible;filter:drop-shadow(0 4px 5px #4a38251a)}
+.human-base ellipse,.human-base path{fill:#f0c9b4;stroke:#d6a990;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round}
+.muscle-zone path{fill:#9f171b;fill-opacity:.96;stroke:#f2d8c7;stroke-width:2;stroke-linejoin:round;stroke-linecap:round;transition:fill .18s,filter .18s}
+.muscle-zone.active path{fill:#d5a33a;stroke:#fff0c8;stroke-width:2.5;filter:drop-shadow(0 0 2px #b98937)}
+.anatomy-landmarks path{fill:none;stroke:#f5e4d8;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;opacity:.95;pointer-events:none}
+@media(max-width:680px){.anatomy-card{padding:12px 5px}.body-svg{max-width:100%;padding:4px 0}}

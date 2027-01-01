@@ -1,4 +1,4 @@
-ATHLETE OS 2027 v6.0
+ATHLETE OS 2027 v7.0
 
 NYTT I V5
 1. Oppgradert muskelkart med mer anatomisk kroppsform, muskelavgrensninger og for-/bakside.
@@ -25,3 +25,6 @@ Dette er en trendindikator for egen treningslogg, ikke en vitenskapelig test ell
 
 
 V6: Rebuilt the muscle-map SVG with more human proportions, anatomically separated muscle regions, and improved front/back contours.
+
+
+V7: Rebuilt the muscle map as an original anterior/posterior anatomy-style illustration with a natural human silhouette, separated muscle bellies, warm skin base and dark red muscle regions. Muscle groups remain clickable and highlight based on logged strength sessions.
