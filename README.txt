@@ -1,4 +1,4 @@
-ATHLETE OS 2027 v5.0
+ATHLETE OS 2027 v6.0
 
 NYTT I V5
 1. Oppgradert muskelkart med mer anatomisk kroppsform, muskelavgrensninger og for-/bakside.
@@ -10,7 +10,7 @@ OPPDATERING
 2. Pakk ut ZIP-filen.
 3. Last opp alle filene i mappen athlete-update til roten av GitHub-repositoryet og erstatt filene med samme navn.
 4. Commit changes. GitHub Pages publiserer automatisk.
-5. Lukk appen helt og åpne på nytt. Service worker-cache er oppdatert til v5. Hvis gammel visning fortsatt vises, last siden på nytt eller tøm nettstedsdata.
+5. Lukk appen helt og åpne på nytt. Service worker-cache er oppdatert til v6. Hvis gammel visning fortsatt vises, last siden på nytt eller tøm nettstedsdata.
 
 DATA OG TOLKNING
 - Eksisterende localStorage-nøkler er beholdt. Tidligere økter, rutiner, kne- og matlogg skal derfor følge med på samme nettleser/enhet.
@@ -22,3 +22,6 @@ DATA OG TOLKNING
 
 VIKTIG
 Dette er en trendindikator for egen treningslogg, ikke en vitenskapelig test eller medisinsk vurdering. Sammenlign helst like testforhold. Muscle map er en illustrativ muskeloversikt, ikke en presis medisinsk anatomiplansje.
+
+
+V6: Rebuilt the muscle-map SVG with more human proportions, anatomically separated muscle regions, and improved front/back contours.

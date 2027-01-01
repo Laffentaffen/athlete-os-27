@@ -24,3 +24,6 @@
 .index-breakdown span{display:block;font-size:9px;color:var(--muted)}
 .index-breakdown b{display:block;font-size:14px;margin-top:4px}
 @media(max-width:680px){.index-breakdown{grid-template-columns:1fr 1fr}.index-summary strong{font-size:30px}}
+
+/* v6 anatomical atlas: human proportions, softer contours and clearer muscle separation */
+.body-svg{max-width:330px;padding:4px 0}.body-svg svg{filter:drop-shadow(0 5px 14px #0005)}.silhouette circle,.silhouette path{fill:#657568;fill-opacity:.72;stroke:#a6b6a5;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.muscle-zone path{fill:#91a982;fill-opacity:.62;stroke:#d0dfc4;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}.muscle-zone.active path{fill:#c4e99b;fill-opacity:.98;stroke:#f0ffdf;stroke-width:2}.anatomy-detail path{fill:none;stroke:#344538;stroke-width:1.7;stroke-linecap:round;opacity:.78}.anatomy-joints path{fill:none;stroke:#aab9a8;stroke-width:1.2;stroke-dasharray:3 5;opacity:.55}
